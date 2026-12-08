@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 7,
+ "why": "Trợ lý trả lời tài xế bằng giải mã greedy nên token đầu là thứ thật sự in ra: đòi ≥ 90 % trùng top-1 và mean KLD ≤ 0,05 (vùng gần như không mất mát); 30 câu tiếng Việt thì ±1 câu là nhiễu, nên cho tụt tối đa 2 câu (≈ 6,7 điểm %) so với bản lớn nhất."
 }
